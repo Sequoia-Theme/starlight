@@ -1,0 +1,75 @@
+/* Sequoia Retro Dark for Astro Starlight */
+@layer starlight, sequoia;
+
+@layer sequoia {
+  :root,
+  ::backdrop {
+  --sl-color-accent-low: hsl(31, 30%, 4%);
+  --sl-color-accent: #a27e57;
+  --sl-color-accent-high: hsl(31, 30%, 74%);
+  --sl-color-white: #868690;
+  --sl-color-gray-1: hsl(240, 4%, 63%);
+  --sl-color-gray-2: #575861;
+  --sl-color-gray-3: #43444d;
+  --sl-color-gray-4: hsl(234, 5%, 21%);
+  --sl-color-gray-5: #111216;
+  --sl-color-gray-6: hsl(228, 14%, 15%);
+  --sl-color-black: #0f1014;
+  --sl-hue-orange: 12;
+  --sl-color-orange-low: hsl(12, 66%, 27%);
+  --sl-color-orange: #da674b;
+  --sl-color-orange-high: hsl(12, 66%, 72%);
+  --sl-hue-green: 126;
+  --sl-color-green-low: hsl(126, 18%, 18%);
+  --sl-color-green: #648f68;
+  --sl-color-green-high: hsl(126, 18%, 63%);
+  --sl-hue-blue: 31;
+  --sl-color-blue-low: hsl(31, 30%, 19%);
+  --sl-color-blue: #a27e57;
+  --sl-color-blue-high: hsl(31, 30%, 64%);
+  --sl-hue-purple: 40;
+  --sl-color-purple-low: hsl(40, 78%, 29%);
+  --sl-color-purple: #e8b246;
+  --sl-color-purple-high: hsl(40, 78%, 74%);
+  --sl-hue-red: 193;
+  --sl-color-red-low: hsl(193, 17%, 28%);
+  --sl-color-red: #829fa7;
+  --sl-color-red-high: hsl(193, 17%, 73%);
+  }
+
+  :root[data-theme='light'],
+  [data-theme='light'] ::backdrop {
+  --sl-color-accent-low: hsl(33, 42%, 13%);
+  --sl-color-accent: #8a6539;
+  --sl-color-accent-high: hsl(33, 42%, 83%);
+  --sl-color-white: #282930;
+  --sl-color-gray-1: hsl(232, 9%, 27%);
+  --sl-color-gray-2: #42434e;
+  --sl-color-gray-3: #565760;
+  --sl-color-gray-4: hsl(235, 8%, 43%);
+  --sl-color-gray-5: hsl(235, 8%, 63%);
+  --sl-color-gray-6: hsl(230, 12%, 100%);
+  --sl-color-gray-7: #e2e3e8;
+  --sl-color-black: #edeef2;
+  --sl-hue-orange: 12;
+  --sl-color-orange-low: hsl(12, 55%, 78%);
+  --sl-color-orange: #bf5238;
+  --sl-color-orange-high: hsl(12, 55%, 33%);
+  --sl-hue-green: 126;
+  --sl-color-green-low: hsl(126, 20%, 66%);
+  --sl-color-green: #4a704e;
+  --sl-color-green-high: hsl(126, 20%, 21%);
+  --sl-hue-blue: 33;
+  --sl-color-blue-low: hsl(33, 42%, 68%);
+  --sl-color-blue: #8a6539;
+  --sl-color-blue-high: hsl(33, 42%, 23%);
+  --sl-hue-purple: 40;
+  --sl-color-purple-low: hsl(40, 61%, 79%);
+  --sl-color-purple: #c99730;
+  --sl-color-purple-high: hsl(40, 61%, 34%);
+  --sl-hue-red: 195;
+  --sl-color-red-low: hsl(195, 16%, 74%);
+  --sl-color-red: #5f7982;
+  --sl-color-red-high: hsl(195, 16%, 29%);
+  }
+}
